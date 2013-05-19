@@ -1,0 +1,1 @@
+To use emblems in your Magic: The Gathering game, you simply click the "Gimme an Emblem" button to get a new emblem. Then simply do whatever the emblem tells you to do.
